@@ -26,47 +26,18 @@
 
 ---
 
-## Git City
+## 🔥 GitHub Stats  
 
-<a href="https://www.thegitcity.com/?ref=jaswanth-kumar-2007">
-  <img src="https://raw.githubusercontent.com/Jaswanth-Kumar-2007/Jaswanth-Kumar-2007/refs/heads/main/gitcity-jaswanth-kumar-2007-landscape.png">
-</a>
 
+[![GitHub Stats](https://github-stats-extended.vercel.app/api?username=Jaswanth-Kumar-2007&show_icons=true&include_all_commits=true&theme=dark)](https://github-stats-extended.vercel.app/api?username=Jaswanth-Kumar-2007&show_icons=true&include_all_commits=true&theme=dark)
+
+[![GitHub Stats](https://github-stats-extended.vercel.app/api/top-langs?username=Jaswanth-Kumar-2007&layout=donut&theme=light_github)](https://github-stats-extended.vercel.app/api/top-langs?username=Jaswanth-Kumar-2007&layout=donut&theme=light_github)
+
+---
 
 ## Profile Views
 
 <img src="https://count.getloli.com/@Jaswanth-Kumar-2007?name=Jaswanth-Kumar-2007?theme=gelboor&padding=7&offset=0&align=top&scale=1&pixelated=1&darkmode=1" width="500" style="max-width: 100%;" />
-
----
-
-## 🔥 GitHub Stats  
-
-<div align="center">
-  <table border="0" cellpadding="0" cellspacing="5" width="100%">
-  <tr>
-    <td align="center" width="50%">
-      <img src="https://github-readme-stats.anuraghazra1.vercel.app/api?username=Jaswanth-Kumar-2007&theme=dark&hide_border=true&show_icons=true" alt="GitHub Stats" width="100%" />
-    </td>
-    <td align="center" width="50%">
-      <img src="https://github-readme-stats-fast.vercel.app/api/streak?username=Jaswanth-Kumar-2007&theme=github_dark&hide_border=false" alt="Streak Stats" width="100%" />
-    </td>
-  </tr>
-</table>
-</div>
-
----
-
-### 💬 Random Dev Quote  
-<p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical" alt="Dev Quote"/>
-</p>
-
----
-
-### 😂 Dev Meme  
-<p align="center">
-  <img src="https://readme-jokes.vercel.app/api?hideBorder&theme=radical" alt="Jokes Card"/>
-</p>
 
 ---
 
