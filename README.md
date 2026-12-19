@@ -11,10 +11,6 @@
   </a>
 </p>
 
-<p align="center">
-  <img src="https://github.com/user-attachments/assets/a4e0e85c-67b7-4b95-beb5-f367a598d88f" alt="Intro animation" width="600" />
-</p>
-
 ---
 
 ## ✨ About Me
