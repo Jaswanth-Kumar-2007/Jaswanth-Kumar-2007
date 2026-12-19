@@ -38,7 +38,7 @@
 
 <p align="center">
   <b><a href="https://github.com/Jaswanth-Kumar-2007/CourseFlow">CourseFlow</a></b> · <a href="https://course-flow-blush.vercel.app">Live demo</a><br>
-  Course selection and timetable generator for IIT Bhilai. Course data was extracted from the institute's PDFs into structured JSON,<br>
+  Course selection and timetable generator.Course data was extracted from the institute's PDFs into structured JSON,<br>
   and the React + TypeScript (Vite) app builds conflict-aware weekly timetables from it.
 </p>
 
